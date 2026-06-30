@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR4b0039/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4b0039/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 王獻之集二卷
+  identifiers:
+    krp: KR4b0039
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0039.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0039_001-CHANT.yaml, hash: 'sha256:954d31bbc2811fb45e68042181b7ca2f5975795b0b05d3fbae66c7875d60386c'}
+  - {seq: 2, filename: KR4b0039_002-CHANT.yaml, hash: 'sha256:dc095bd98bd3e5a63e6ce8b77faea92fee2186523460da5fdbf8c9e298d8220d'}
+  - {seq: 3, filename: KR4b0039_003-CHANT.yaml, hash: 'sha256:f8fbb177255c4c8eb83c513970b26fbd8796247050bbb9edcb4249e82a125493'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0039_001-CHANT.markers.yaml, hash: 'sha256:ea6c5af42d3f194b2354f7a65ad29c474cfe61df1b48aec373a21838209a2872'}
+  - {seq: 2, role: markers, filename: assets/KR4b0039_002-CHANT.markers.yaml, hash: 'sha256:711625b33aa700bddcb4827a9aac76cd0054626e883f2de523512d2f946557ec'}
+  - {seq: 3, role: markers, filename: assets/KR4b0039_003-CHANT.markers.yaml, hash: 'sha256:d7cd051cfbdbf7c1a44d4be2ae58716f7261c26a4e8abc94e91eb8673dcb20df'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0039_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 141
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0039_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4812
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4b0039_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 548
+  label: 附錄
+  type: section
+  level: 1
+hash: sha256:0dde1622958a11503c97a3d94e76e9771b02cb34ad9d0e93781481bbd544096a

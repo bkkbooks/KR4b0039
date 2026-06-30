@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0039/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷一桃葉歌二首桃葉復桃葉渡江不用楫但渡無所苦我自迎接汝隋書二十二南史陳後主紀玉臺新詠十作情人桃葉歌書鈔百三十八類聚四十三樂府詩集四十五詩紀三十二桃葉復桃葉桃葉連桃根相憐兩樂事獨使我殷勤玉臺新詠十類聚四十三樂府詩集四十五詩紀三十二桃葉映紅花無風自婀娜春花映何限感郎獨採我樂府詩集四十五
+  hash: sha256:a67a3d0794a4136dc7f20715f6b09e99ac83f83695ffc4aaef4a310c9b868902
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0039_CHANT_001-1a.1-h}
+metadata:
+  title: 王獻之集二卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0039.xml
+hash: sha256:954d31bbc2811fb45e68042181b7ca2f5975795b0b05d3fbae66c7875d60386c
